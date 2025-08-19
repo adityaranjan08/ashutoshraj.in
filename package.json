@@ -1,0 +1,12 @@
+{
+  "name": "ashutoshraj.in",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">\r <table>\r   <tr>\r     <td width=\"50%\">\r       <a href=\"https://ashutoshraj.in\">\r         <img width=\"100%\" src=\"img/ashu3.JPG\" alt=\"Ashutosh Raj\">\r       </a>\r       <br>\r       <sup><strong>Website:</strong> My Portfolio</sup>\r     </td>\r   </tr>\r </table>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

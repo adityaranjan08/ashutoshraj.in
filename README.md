@@ -41,11 +41,11 @@
     </tbody>
 </table>
 
+---
+
+![Ashutosh Raj](img/ashu3.JPG)
 
 ## References
-<footer class="container">
-    <div class="copyright">
-        Template by <a href="https://networkchuck.com/" target="_blank" rel="noopener noreferrer">Network Chuck</a>
-    </div>
-</footer>
+
+Template by [Network Chuck](https://networkchuck.com/)
 
